@@ -1,0 +1,2 @@
+# Attribution and release permission
+Reconstructed from the submitted Design Engineering team project report, Dr. S. & S. S. Ghandhy Government Engineering College. The report credits six students and a faculty guide. This is a team project, not a sole-author claim. Confirm teammate and institution permission before publicly releasing the code. Add agreed attribution and a license only after obtaining the necessary permission. The original report, student identifiers, credentials and attendance screenshots are not included.
