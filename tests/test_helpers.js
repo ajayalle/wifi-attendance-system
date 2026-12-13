@@ -1,0 +1,14 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+const context = vm.createContext({});
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../apps-script/Code.gs'), 'utf8'), context);
+assert.equal(context.normalizeMac(' aa:bb:cc:dd:ee:ff '), 'AA:BB:CC:DD:EE:FF');
+assert.equal(context.attendancePercent(['P','A','P','']), 200/3);
+assert.equal(context.attendancePercent([]), 0);
+assert.equal(context.columnToLetter(1), 'A');
+assert.equal(context.columnToLetter(26), 'Z');
+assert.equal(context.columnToLetter(27), 'AA');
+assert.equal(context.columnToLetter(703), 'AAA');
+console.log('7 helper assertions passed');
